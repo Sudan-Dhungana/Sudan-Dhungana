@@ -1,16 +1,13 @@
 <div align="center">
 
-  <!-- Animated Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=170&section=header&text=Sudan%20Dhungana&fontSize=46&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20Systems%20%26%20Desktop%20Tooling&descAlignY=62&descSize=16" width="100%" alt="Sudan Dhungana Header" />
+  # Sudan Dhungana
 
-  <!-- Dynamic Typing Tagline -->
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+clean+web+%26+mobile+systems.;Crafting+native+Windows+utilities+%26+mods.;Focused+on+performance%2C+architecture%2C+and+zero+bloat.)](https://sudan-dhungana.github.io)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+clean+web+%26+mobile+systems.;Crafting+native+Windows+utilities+%26+mods.)](https://sudan-dhungana.github.io)
 
   <br/>
 
-  <!-- Primary Link -->
   <a href="https://sudan-dhungana.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-sudan--dhungana.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/sudan--dhungana.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="sudan-dhungana.github.io" />
   </a>
 
 </div>
@@ -19,7 +16,7 @@
 
 ### `> whoami`
 
-Software developer focused on building fast, modular applications—from multi-tenant web platforms and mobile clients to native Windows 11 desktop tools. I prefer clean architecture, predictable state, and solving problems at the root over chasing heavy abstractions or bloated frameworks.
+Software developer focused on building fast, modular applications—from multi-tenant web platforms and mobile clients to native Windows 11 desktop tools.
 
 ---
 
@@ -65,22 +62,12 @@ Software developer focused on building fast, modular applications—from multi-t
 
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :---: |
-| **HostelUpy** | Multi-tenant hostel management platform with RBAC & mobile client | `Next.js` `FastAPI` `Expo` | `Active` |
 | **NotificationReader** | Background Windows 11 notification reader with live captions & filters | `WinUI 3` `C#` `MSIX` | `Active` |
+| [**RecruitUp**](https://recruitup.wishers.tech/login) | Manpower agency management & accounting platform with real-time notifications | `Next.js` `FastAPI` `PostgreSQL` | `Active` |
+| **HostelUpy** | Multi-tenant hostel management platform with RBAC & mobile client | `Next.js` `FastAPI` `Expo` | `Active` |
 
 ---
 
 ### `> off_the_clock`
 
 When I'm not shipping apps or tweaking system workflows, I spend free time building interactive scenes, experimenting with real-time engines, and crafting assets in **Blender**, **Unreal Engine**, **Godot**, and **Three.js**.
-
----
-
-### `> activity`
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sudan-Dhungana&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=f8fafc&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
-</div>
-
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=90&section=footer" width="100%" alt="Footer Wave" />
