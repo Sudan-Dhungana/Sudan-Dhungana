@@ -10,8 +10,6 @@
 
 </div>
 
----
-
 ### `> whoami`
 
 Software developer focused on building fast, modular applications—from multi-tenant web platforms and mobile clients to native Windows 11 desktop tools.
