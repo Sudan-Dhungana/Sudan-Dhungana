@@ -2,8 +2,6 @@
   
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+clean+web+%26+mobile+systems.;Crafting+native+Windows+utilities+%26+mods.)](https://sudan-dhungana.github.io)
 
-  <br/>
-
 </div>
 
 ### `> whoami`
