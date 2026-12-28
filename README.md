@@ -4,10 +4,6 @@
 
   <br/>
 
-  <a href="https://sudan-dhungana.github.io">
-    <img src="https://img.shields.io/badge/sudan--dhungana.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="sudan-dhungana.github.io" />
-  </a>
-
 </div>
 
 ### `> whoami`
